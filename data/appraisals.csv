@@ -1,0 +1,91 @@
+tool,study,doi,url,D1,D2,D3,D4,D5,overall,D6,D7,C1,C2,C3,C4,C5,number_of_Y,question,framing_names_loneliness,framing_recruitment_loneliness,framing_withheld_aim,start_score,risk_of_bias,inconsistency,indirectness,imprecision,publication_bias,family
+RoB 2,Robinson 2013 PARO,10.1016/j.jamda.2013.02.007,https://doi.org/10.1016/j.jamda.2013.02.007,SC,SC,L,SC,SC,Some concerns,,,,,,,,,,,,,,,,,,,
+RoB 2,CARESSES 2022 Pepper,10.1007/s12369-021-00781-x,https://doi.org/10.1007/s12369-021-00781-x,SC,SC,SC,SC,H,High,,,,,,,,,,,,,,,,,,,
+RoB 2,BOCCO 2025,10.2196/74422,https://doi.org/10.2196/74422,SC,L,L,SC,L,Some concerns,,,,,,,,,,,,,,,,,,,
+RoB 2,Chen 2024b PARO group,10.1016/j.jamda.2024.105228,https://doi.org/10.1016/j.jamda.2024.105228,SC,L,L,SC,SC,Some concerns,,,,,,,,,,,,,,,,,,,
+RoB 2,Banks 2008 AIBO,10.1016/j.jamda.2007.11.007,https://doi.org/10.1016/j.jamda.2007.11.007,SC,SC,SC,SC,SC,Some concerns,,,,,,,,,,,,,,,,,,,
+RoB 2,Demirag 2022 robotic cat,10.1016/j.ctcp.2022.101647,https://doi.org/10.1016/j.ctcp.2022.101647,H,SC,L,SC,SC,High,,,,,,,,,,,,,,,,,,,
+RoB 2,Sidner 2018 Reeti,10.1145/3213050,https://doi.org/10.1145/3213050,SC,SC,SC,SC,SC,Some concerns,,,,,,,,,,,,,,,,,,,
+RoB 2,Wexler 2018 robotic pet,10.1093/geroni/igy023.2699,https://doi.org/10.1093/geroni/igy023.2699,SC,SC,SC,SC,SC,Some concerns,,,,,,,,,,,,,,,,,,,
+RoB 2,Wang 2025 robotic cat,10.1093/geroni/igaf122.2245,https://doi.org/10.1093/geroni/igaf122.2245,SC,SC,SC,SC,SC,Some concerns,,,,,,,,,,,,,,,,,,,
+RoB 2,Bradwell 2022 Joy for All,10.2196/38864,https://doi.org/10.2196/38864,L,SC,H,SC,SC,High,,,,,,,,,,,,,,,,,,,
+ROBINS-I,Lim 2023 PIO,10.3389/fpubh.2023.1097485,https://doi.org/10.3389/fpubh.2023.1097485,S,M,L,M,M,Serious,S,M,,,,,,,,,,,,,,,,,
+ROBINS-I,Chang 2026 Kebbi,10.1177/07334648261446136,https://doi.org/10.1177/07334648261446136,S,M,L,M,L,Serious,S,M,,,,,,,,,,,,,,,,,
+ROBINS-I,Follmann 2021 TEMI,10.3390/ijerph18094846,https://doi.org/10.3390/ijerph18094846,C,S,M,S,M,Critical,S,C,,,,,,,,,,,,,,,,,
+ROBINS-I,Chen 2024a PARO dementia,10.1080/07317115.2022.2117674,https://doi.org/10.1080/07317115.2022.2117674,M,M,L,M,M,Serious,S,S,,,,,,,,,,,,,,,,,
+ROBINS-I,Hyodol controlled 2026,10.1177/07334648261469230,https://doi.org/10.1177/07334648261469230,S,M,L,M,NI,Serious,M,M,,,,,,,,,,,,,,,,,
+ROBINS-I,Kanamori 2002 AIBO,10.3143/geriatrics.39.214,https://doi.org/10.3143/geriatrics.39.214,C,S,M,S,NI,Critical,C,S,,,,,,,,,,,,,,,,,
+ROBINS-I,Hung 2025 telepresence,10.3390/ijerph22050713,https://doi.org/10.3390/ijerph22050713,S,S,M,M,L,Serious,S,S,,,,,,,,,,,,,,,,,
+ROBINS-I,Lei 2024 SARs,10.1080/01634372.2024.2339992,https://doi.org/10.1080/01634372.2024.2339992,S,M,S,M,S,Serious,M,L,,,,,,,,,,,,,,,,,
+ROBINS-I,Fogelson 2022,10.1177/08980101211064605,https://doi.org/10.1177/08980101211064605,S,M,L,M,S,Serious,S,M,,,,,,,,,,,,,,,,,
+ROBINS-I,Kang 2024,10.1093/geroni/igae098.2908,https://doi.org/10.1093/geroni/igae098.2908,S,S,NI,NI,NI,Serious,S,S,,,,,,,,,,,,,,,,,
+ROBINS-I,Fields 2021 NAO,10.1080/13607863.2019.1699016,https://doi.org/10.1080/13607863.2019.1699016,S,M,L,M,M,Serious,S,S,,,,,,,,,,,,,,,,,
+ROBINS-I,Hyodol 2026,10.3390/jcm15010217,https://doi.org/10.3390/jcm15010217,S,S,S,M,M,Serious,M,M,,,,,,,,,,,,,,,,,
+ROBINS-I,Horstmann 2023 Hey Robot,10.1145/3568294.3580135,https://doi.org/10.1145/3568294.3580135,S,M,L,L,L,Serious,S,L,,,,,,,,,,,,,,,,,
+ROBINS-I,Nagata 2025 RoBoHoN,10.1111/psyg.70076,https://doi.org/10.1111/psyg.70076,S,M,L,M,S,Serious,S,M,,,,,,,,,,,,,,,,,
+ROBINS-I,Chen 2020 Taiwan,10.1017/s1041610220000459,https://doi.org/10.1017/s1041610220000459,S,M,L,M,L,Serious,S,M,,,,,,,,,,,,,,,,,
+ROBINS-I,Laban 2024 long-term HRI,10.1007/s12369-023-01076-z,https://doi.org/10.1007/s12369-023-01076-z,S,M,L,L,L,Serious,S,L,,,,,,,,,,,,,,,,,
+ROBINS-I,Laban 2025 caregivers,10.1007/s12369-024-01207-0,https://doi.org/10.1007/s12369-024-01207-0,S,M,L,L,L,Serious,S,L,,,,,,,,,,,,,,,,,
+ROBINS-I,Laban 2025 what people share,10.1109/ro-man63969.2025.11217573,https://doi.org/10.1109/ro-man63969.2025.11217573,S,M,L,M,NI,Serious,S,M,,,,,,,,,,,,,,,,,
+ROBINS-I,Tkatch 2021 animatronic,10.1080/13607863.2020.1758906,https://doi.org/10.1080/13607863.2020.1758906,S,S,M,M,S,Serious,S,S,,,,,,,,,,,,,,,,,
+ROBINS-I,Hyodol underserved 2026,10.1093/geroni/igag057,https://doi.org/10.1093/geroni/igag057,S,C,M,S,C,Critical,S,C,,,,,,,,,,,,,,,,,
+ROBINS-I,Kim 2023,10.1192/j.eurpsy.2023.252,https://doi.org/10.1192/j.eurpsy.2023.252,S,S,NI,NI,NI,Serious,S,S,,,,,,,,,,,,,,,,,
+ROBINS-I,Lee 2024 Hyodol pilot,10.1177/07334648241236081,https://doi.org/10.1177/07334648241236081,S,M,L,M,S,Serious,S,M,,,,,,,,,,,,,,,,,
+ROBINS-I,Kuroishi 2025 Romi,10.1111/ggi.70114,https://doi.org/10.1111/ggi.70114,S,M,L,M,NI,Serious,M,M,,,,,,,,,,,,,,,,,
+MMAT,Eyssel 2013,10.1109/hri.2013.6483531,https://doi.org/10.1109/hri.2013.6483531,,,,,,,,,?,?,Y,N,Y,2.0,,,,,,,,,,,
+MMAT,Eyssel 2015,10.1109/roman.2015.7333647,https://doi.org/10.1109/roman.2015.7333647,,,,,,,,,?,?,Y,N,Y,2.0,,,,,,,,,,,
+MMAT,Li 2020 rejection,10.1145/3319502.3374777,https://doi.org/10.1145/3319502.3374777,,,,,,,,,N,N,Y,?,Y,2.0,,,,,,,,,,,
+MMAT,Li 2020 good-uniqueness,10.1109/ichms49158.2020.9209343,https://doi.org/10.1109/ichms49158.2020.9209343,,,,,,,,,N,N,Y,?,?,1.0,,,,,,,,,,,
+MMAT,Li 2020 state-primed,10.1088/1742-6596/1631/1/012024,https://doi.org/10.1088/1742-6596/1631/1/012024,,,,,,,,,?,Y,?,N,Y,2.0,,,,,,,,,,,
+MMAT,Dang 2023,10.1016/j.chb.2022.107637,https://doi.org/10.1016/j.chb.2022.107637,,,,,,,,,Y,N,Y,Y,Y,4.0,,,,,,,,,,,
+MMAT,Feng 2025,10.1016/j.paid.2024.112979,https://doi.org/10.1016/j.paid.2024.112979,,,,,,,,,Y,N,Y,Y,Y,4.0,,,,,,,,,,,
+MMAT,Leichtmann 2025,10.1007/s12369-025-01210-z,https://doi.org/10.1007/s12369-025-01210-z,,,,,,,,,Y,?,Y,?,Y,3.0,,,,,,,,,,,
+MMAT,Dang 2024 SPPS,10.1177/19485506231170917,https://doi.org/10.1177/19485506231170917,,,,,,,,,?,?,Y,N,Y,2.0,,,,,,,,,,,
+MMAT,Dang 2024 TechFore,10.1016/j.techfore.2024.123683,https://doi.org/10.1016/j.techfore.2024.123683,,,,,,,,,?,?,Y,N,Y,2.0,,,,,,,,,,,
+MMAT,Jung 2023,10.1109/ro-man57019.2023.10309617,https://doi.org/10.1109/ro-man57019.2023.10309617,,,,,,,,,N,N,Y,?,?,1.0,,,,,,,,,,,
+MMAT,Abubshait 2022,10.1007/978-3-031-24670-8_23,https://doi.org/10.1007/978-3-031-24670-8_23,,,,,,,,,N,?,Y,N,?,1.0,,,,,,,,,,,
+MMAT,Laban 2023,10.1109/ro-man57019.2023.10309551,https://doi.org/10.1109/ro-man57019.2023.10309551,,,,,,,,,Y,N,Y,?,Y,3.0,,,,,,,,,,,
+MMAT,Penner 2022,10.3390/robotics11060121,https://doi.org/10.3390/robotics11060121,,,,,,,,,?,?,Y,N,Y,2.0,,,,,,,,,,,
+MMAT,Dang 2025 pilot,10.1177/02761467251363564,https://doi.org/10.1177/02761467251363564,,,,,,,,,?,N,Y,Y,?,2.0,,,,,,,,,,,
+MMAT,Heck 2025,10.1109/ro-man63969.2025.11217619,https://doi.org/10.1109/ro-man63969.2025.11217619,,,,,,,,,N,N,Y,?,?,1.0,,,,,,,,,,,
+MMAT,Huppertz 2023,10.3928/00989134-20230309-04,https://doi.org/10.3928/00989134-20230309-04,,,,,,,,,Y,N,Y,N,Y,3.0,,,,,,,,,,,
+MMAT,Chiu 2022,10.1111/ajag.13075,https://doi.org/10.1111/ajag.13075,,,,,,,,,?,N,Y,?,?,1.0,,,,,,,,,,,
+MMAT,Tan 2026,10.1109/acdsa67686.2026.11468136,https://doi.org/10.1109/acdsa67686.2026.11468136,,,,,,,,,N,Y,?,N,Y,2.0,,,,,,,,,,,
+MMAT,Kühne 2022,10.1515/pjbr-2022-0002,https://doi.org/10.1515/pjbr-2022-0002,,,,,,,,,N,N,Y,?,Y,2.0,,,,,,,,,,,
+MMAT,Horstmann 2023,10.1145/3568294.3580135,https://doi.org/10.1145/3568294.3580135,,,,,,,,,N,N,Y,?,?,1.0,,,,,,,,,,,
+MMAT,Chen 2024a PARO dementia,10.1080/07317115.2022.2117674,https://doi.org/10.1080/07317115.2022.2117674,,,,,,,,,?,Y,Y,N,Y,3.0,,,,,,,,,,,
+MMAT,Laban 2025 what people share,10.1109/ro-man63969.2025.11217573,https://doi.org/10.1109/ro-man63969.2025.11217573,,,,,,,,,Y,N,Y,?,Y,3.0,,,,,,,,,,,
+GRADE,,,,,,,,,,,,,,,,,,RQ1 -- efficacy,,,,4.0,-1.0,-1.0,0.0,0.0,0.0,
+GRADE,,,,,,,,,,,,,,,,,,RQ2 -- exposure,,,,4.0,-1.0,0.0,0.0,0.0,0.0,
+GRADE,,,,,,,,,,,,,,,,,,"RQ3 -- engagement, depicted robot",,,,2.0,0.0,0.0,0.0,0.0,0.0,
+GRADE,,,,,,,,,,,,,,,,,,"RQ3 -- engagement, co-present robot",,,,2.0,0.0,0.0,0.0,-1.0,0.0,
+GRADE,,,,,,,,,,,,,,,,,,"RQ3 -- attribution, depicted robot",,,,2.0,-1.0,-1.0,0.0,0.0,0.0,
+GRADE,,,,,,,,,,,,,,,,,,"RQ3 -- attribution, co-present robot",,,,2.0,-1.0,-1.0,0.0,0.0,0.0,
+GRADE,,,,,,,,,,,,,,,,,,RQ3 -- acceptance,,,,2.0,-1.0,-1.0,0.0,0.0,0.0,
+Participant framing,Robinson 2013 (PARO),10.1016/j.jamda.2013.02.007,https://doi.org/10.1016/j.jamda.2013.02.007,,,,,,,,,,,,,,,,no,no,no,,,,,,,randomised
+Participant framing,CARESSES 2022 (Pepper),10.1007/s12369-021-00781-x,https://doi.org/10.1007/s12369-021-00781-x,,,,,,,,,,,,,,,,no,no,no,,,,,,,randomised
+Participant framing,BOCCO 2025 (Murayama),10.2196/74422,https://doi.org/10.2196/74422,,,,,,,,,,,,,,,,no,no,no,,,,,,,randomised
+Participant framing,Chen 2024b (PARO group RCT),10.1016/j.jamda.2024.105228,https://doi.org/10.1016/j.jamda.2024.105228,,,,,,,,,,,,,,,,no,no,no,,,,,,,randomised
+Participant framing,Banks 2008 (AIBO),10.1016/j.jamda.2007.11.007,https://doi.org/10.1016/j.jamda.2007.11.007,,,,,,,,,,,,,,,,no,no,no,,,,,,,randomised
+Participant framing,Demirag 2022 (robotic cat),10.1016/j.ctcp.2022.101647,https://doi.org/10.1016/j.ctcp.2022.101647,,,,,,,,,,,,,,,,no,no,no,,,,,,,randomised
+Participant framing,"Sidner 2018 (Reeti, 3-arm)",10.1145/3213050,https://doi.org/10.1145/3213050,,,,,,,,,,,,,,,,no,no,no,,,,,,,randomised
+Participant framing,Lim 2023 (PIO),10.3389/fpubh.2023.1097485,https://doi.org/10.3389/fpubh.2023.1097485,,,,,,,,,,,,,,,,no,no,no,,,,,,,non-randomised
+Participant framing,Chang 2026 (Kebbi),10.1177/07334648261446136,https://doi.org/10.1177/07334648261446136,,,,,,,,,,,,,,,,no,no,no,,,,,,,non-randomised
+Participant framing,Follmann 2021 (TEMI),10.3390/ijerph18094846,https://doi.org/10.3390/ijerph18094846,,,,,,,,,,,,,,,,no,no,no,,,,,,,non-randomised
+Participant framing,"Chen 2024a (PARO dementia, quasi-exp)",10.1080/07317115.2022.2117674,https://doi.org/10.1080/07317115.2022.2117674,,,,,,,,,,,,,,,,no,no,no,,,,,,,non-randomised
+Participant framing,Hyodol controlled 2026,10.1177/07334648261469230,https://doi.org/10.1177/07334648261469230,,,,,,,,,,,,,,,,no,yes,no,,,,,,,non-randomised
+Participant framing,Kanamori 2002 (AIBO),10.3143/geriatrics.39.214,https://doi.org/10.3143/geriatrics.39.214,,,,,,,,,,,,,,,,no,no,no,,,,,,,non-randomised
+Participant framing,Hung 2025 (telepresence),10.3390/ijerph22050713,https://doi.org/10.3390/ijerph22050713,,,,,,,,,,,,,,,,no,no,no,,,,,,,non-randomised
+Participant framing,Lei 2024 (SARs China),10.1080/01634372.2024.2339992,https://doi.org/10.1080/01634372.2024.2339992,,,,,,,,,,,,,,,,no,no,no,,,,,,,non-randomised
+Participant framing,Fogelson 2022 (pet robots),10.1177/08980101211064605,https://doi.org/10.1177/08980101211064605,,,,,,,,,,,,,,,,no,no,no,,,,,,,non-randomised
+Participant framing,Kang 2024 (robotic pets),10.1093/geroni/igae098.2908,https://doi.org/10.1093/geroni/igae098.2908,,,,,,,,,,,,,,,,no,no,no,,,,,,,non-randomised
+Participant framing,Fields 2021 (NAO),10.1080/13607863.2019.1699016,https://doi.org/10.1080/13607863.2019.1699016,,,,,,,,,,,,,,,,no,no,no,,,,,,,non-randomised
+Participant framing,Hyodol 2026,10.3390/jcm15010217,https://doi.org/10.3390/jcm15010217,,,,,,,,,,,,,,,,no,no,no,,,,,,,non-randomised
+Participant framing,Horstmann 2023 (Hey Robot),10.1145/3568294.3580135,https://doi.org/10.1145/3568294.3580135,,,,,,,,,,,,,,,,no,no,no,,,,,,,non-randomised
+Participant framing,Nagata 2025 (RoBoHoN),10.1111/psyg.70076,https://doi.org/10.1111/psyg.70076,,,,,,,,,,,,,,,,no,no,no,,,,,,,non-randomised
+Participant framing,Chen 2020 (Taiwan),10.1017/s1041610220000459,https://doi.org/10.1017/s1041610220000459,,,,,,,,,,,,,,,,no,no,no,,,,,,,non-randomised
+Participant framing,Laban 2024 (long-term HRI),10.1007/s12369-023-01076-z,https://doi.org/10.1007/s12369-023-01076-z,,,,,,,,,,,,,,,,no,no,no,,,,,,,non-randomised
+Participant framing,Laban 2025 (caregivers),10.1007/s12369-024-01207-0,https://doi.org/10.1007/s12369-024-01207-0,,,,,,,,,,,,,,,,no,no,no,,,,,,,non-randomised
+Participant framing,Laban 2025 (What People Share),10.1109/ro-man63969.2025.11217573,https://doi.org/10.1109/ro-man63969.2025.11217573,,,,,,,,,,,,,,,,no,no,no,,,,,,,non-randomised
+Participant framing,Tkatch 2021 (animatronic),10.1080/13607863.2020.1758906,https://doi.org/10.1080/13607863.2020.1758906,,,,,,,,,,,,,,,,no,yes,no,,,,,,,non-randomised
+Participant framing,Hyodol underserved 2026,10.1093/geroni/igag057,https://doi.org/10.1093/geroni/igag057,,,,,,,,,,,,,,,,no,no,no,,,,,,,non-randomised
